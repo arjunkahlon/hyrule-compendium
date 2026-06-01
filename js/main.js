@@ -582,7 +582,7 @@ function addEventList(list, event, fnct) {
 function getCreatures() {
   const creatureRequest = new XMLHttpRequest();
   $loadSpinner.classList.remove('hidden');
-  creatureRequest.open('GET', 'https://botw-compendium.herokuapp.com/api/v3/compendium/category/creatures');
+  creatureRequest.open('GET', 'https://api.hyrule-compendium.com/api/v3/compendium/category/creatures');
   creatureRequest.responseType = 'json';
   creatureRequest.addEventListener('load', function () {
     $loadSpinner.classList.add('hidden');
@@ -632,7 +632,7 @@ function getCreatures() {
 
 function getMonsters() {
   const monsterRequest = new XMLHttpRequest();
-  monsterRequest.open('GET', 'https://botw-compendium.herokuapp.com/api/v3/compendium/category/monsters');
+  monsterRequest.open('GET', 'https://api.hyrule-compendium.com/api/v3/compendium/category/monsters');
   monsterRequest.responseType = 'json';
   monsterRequest.addEventListener('load', function () {
 
@@ -669,7 +669,7 @@ function getMonsters() {
 
 function getMaterials() {
   const materialRequest = new XMLHttpRequest();
-  materialRequest.open('GET', 'https://botw-compendium.herokuapp.com/api/v3/compendium/category/materials');
+  materialRequest.open('GET', 'https://api.hyrule-compendium.com/api/v3/compendium/category/materials');
   materialRequest.responseType = 'json';
   materialRequest.addEventListener('load', function () {
 
@@ -706,7 +706,7 @@ function getMaterials() {
 
 function getEquipment() {
   const equipmentRequest = new XMLHttpRequest();
-  equipmentRequest.open('GET', 'https://botw-compendium.herokuapp.com/api/v3/compendium/category/equipment');
+  equipmentRequest.open('GET', 'https://api.hyrule-compendium.com/api/v3/compendium/category/equipment');
   equipmentRequest.responseType = 'json';
   equipmentRequest.addEventListener('load', function () {
 
@@ -743,7 +743,7 @@ function getEquipment() {
 
 function getTreasure() {
   const treasureRequest = new XMLHttpRequest();
-  treasureRequest.open('GET', 'https://botw-compendium.herokuapp.com/api/v3/compendium/category/treasure');
+  treasureRequest.open('GET', 'https://api.hyrule-compendium.com/api/v3/compendium/category/treasure');
   treasureRequest.responseType = 'json';
   treasureRequest.addEventListener('load', function () {
 
